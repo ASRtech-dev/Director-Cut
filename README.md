@@ -149,4 +149,4 @@ npm test
 
 ## License
 
-Private / Studio production workflow software. See repository documentation in [`docs/`](docs/) and [`USER_MANUAL.md`](USER_MANUAL.md) for full technical specifications.
+[MIT](LICENSE). The technical documentation is in [`docs/`](docs/) and [`USER_MANUAL.md`](USER_MANUAL.md).
